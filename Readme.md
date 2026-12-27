@@ -99,3 +99,6 @@ Empty or invalid input.
 Conclusion
 
 This project demonstrates how a greedy algorithm can solve a practical text reconstruction problem using maximum-overlap selection. It also illustrates the trade-off between computational efficiency and guaranteed optimality.
+
+Author 
+Rizwan Mohammed 
